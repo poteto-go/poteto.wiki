@@ -1,7 +1,7 @@
 # Camara
 Camara is a middleware; It provides security header.
-You can use so easy.
-It will never be perfect, but to be better highly recommended.
+You can use so easily.
+It will never be perfect, but be better. Camara is highly recommended.
 Inspired by Helmet.
 
 It required >= 0.6.0
