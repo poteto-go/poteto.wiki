@@ -24,6 +24,7 @@ import (
 	"net/http"
 
 	"github.com/poteto0/poteto"
+        "github.com/poteto0/poteto/middleware"
 )
 
 func main() {
