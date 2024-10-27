@@ -20,3 +20,7 @@ func XXX(ctx poteto.Context) error {
   ...
 }
 ```
+
+## BodyParameter
+You can see this
+https://github.com/poteto0/poteto/wiki/Bind
