@@ -30,7 +30,7 @@ import (
 func main() {
 	p := poteto.New()
 
-	e.Register(middleware.CamaraWithConfig(middleware.DefaultCamaraConfig))
+	p.Register(middleware.CamaraWithConfig(middleware.DefaultCamaraConfig))
 
 	...
 }
