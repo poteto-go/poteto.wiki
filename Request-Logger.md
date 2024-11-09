@@ -7,6 +7,7 @@ Example for logrus https://github.com/sirupsen/logrus.
 
 ```go
 func main() {
+  p := poteto.New()
   log := logrus.New()
   logConfig := middleware.DefaultRequestLoggerConfig
   logConfig.LogHandleFunc = func(ctx poteto.Context, rlv middleware.RequestLoggerValues) error {
