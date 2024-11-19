@@ -39,6 +39,6 @@ p.SetLogger(logger)
 - And you can call from context
 ```go
 func handler(ctx poteto.Context) error {
-  ctx.Logger().Info("logged")
+  ctx.Logger().(Logger).Info("logged")
 }
 ```
