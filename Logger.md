@@ -31,7 +31,7 @@ func(l *logger) Info(args ...any) {
 
 - SetLogger
 ```go
-p := New()
+p := poteto.New()
 logger := NewLogger()
 p.SetLogger(logger)
 ```
