@@ -37,7 +37,7 @@ You can use so easily.
 It will never be perfect, but be better. Camara is highly recommended.
 Inspired by Helmet.
 
-### Version
+## Version
 It requires >= 0.6.0
 
 ## Header & DefaultValue
