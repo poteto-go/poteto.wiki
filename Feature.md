@@ -1,0 +1,22 @@
+# Feature of poteto API
+## RequestId
+### Version
+It requires `>=0.19.0`.
+
+### How to use
+You can get or generate RequestId from context.
+- You can log easily.
+```go
+func handler(ctx poteto.Context) error {
+  reqId := ctx.RequestId()
+  your_logger(reqId)
+}
+```
+- The Response will be include `X-Request-Id`.
+
+### Algo
+1. Get from Context.store
+This makes faster if many time access.
+If you access to requestId in handler, You get from Context.store
+2. Get from Header `X-Request-Id`.
+3. Gen UUID@v4.
