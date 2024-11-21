@@ -23,6 +23,10 @@ If you access to requestId in handler, You get from Context.store
 
 # Feature of Algo (almost all Framework do)
 ## Router uses TrieTree
+Router uses TrieTree. Node's key is split by "/". ex) /user/profile/:id -> (user) => (profile) => (:id)
+- TrieTree
+
+https://medium.com/@gwt200407/data-structure-trie-tree-ea5c9be38a74
 
 ## Using cache of context
 Cached context for the second and subsequent requests.
