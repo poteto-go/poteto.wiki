@@ -20,3 +20,10 @@ This makes faster if many time access.
 If you access to requestId in handler, You get from Context.store
 2. Get from Header `X-Request-Id`.
 3. Gen UUID@v4.
+
+# Feature of Algo (almost all Framework do)
+## Router uses TrieTree
+
+## Using cache of context
+Cached context for the second and subsequent requests.
+it requires `>=0.14.0`.
