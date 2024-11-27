@@ -1,6 +1,6 @@
 # IP Handler
 
-## RealIP
+## RealIP: Mostly Recommended
 1. Get from X-Forwarded-For
 2. Get from X-Real-Ip
 3. Get from RemoteAddr
